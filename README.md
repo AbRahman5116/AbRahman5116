@@ -1,134 +1,110 @@
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:EF93C4,100:FF69B4&text=Welcome%20to%20my%20profile&fontColor=FFFFFF&fontSize=42&fontAlignY=38"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,100:EF93C4&text=Welcome%20to%20my%20profile&fontColor=4A2440&fontSize=42&fontAlignY=38"
-    />
-    <img
-      src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:EF93C4,100:FF69B4&text=Welcome%20to%20my%20profile&fontColor=FFFFFF&fontSize=42&fontAlignY=38"
-      width="100%"
-      alt="Welcome to my GitHub profile"
-    />
-  </picture>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:102A43,100:167D9A&text=ABDURRAHMAN&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Aspiring%20Data%20Engineer&descAlignY=60&descSize=20" width="100%" />
 </p>
 
-<h1 align="center">Hey there, I'm ABDURRAHMAN 👋</h1>
+<h1 align="center">Hi, I'm Abdurrahman 👋</h1>
 
-<h3 align="center">Aspiring Data Engineer | BE Computer Engineering Student</h3>
-
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=700&color=EF93C4&center=true&vCenter=true&width=650&lines=Aspiring+Data+Engineer;SQL+%7C+PostgreSQL+%7C+Data+Analytics;Exploring+ETL+and+Data+Pipelines;Turning+Raw+Data+into+Insights"
-    alt="Animated introduction"
-  />
-</p>
+<h3 align="center">
+  Aspiring Data Engineer | Final-Year BE Computer Engineering Student
+</h3>
 
 <p align="center">
   <a href="https://github.com/AbRahman5116">
-    <img src="https://img.shields.io/github/followers/AbRahman5116?style=for-the-badge&logo=github&label=Followers&color=EF93C4&labelColor=1F1720" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github" />
   </a>
-  <a href="https://github.com/AbRahman5116?tab=repositories">
-    <img src="https://img.shields.io/github/stars/AbRahman5116?style=for-the-badge&logo=github&label=Stars&color=F8BBD0&labelColor=1F1720" />
+  <a href="https://www.linkedin.com/in/abdur-rahman-84572a375/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=AbRahman5116&style=for-the-badge&color=FF69B4&label=Profile+Views" />
+  <a href="mailto:abrahman5116@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail" />
+  </a>
 </p>
 
 ---
 
-## ✨ About Me
+## 👨‍💻 About Me
 
-<table width="100%">
-  <tr>
-    <td width="65%" valign="middle" align="center">
-      <p>
-        Hi, I'm <strong>ABDURRAHMAN</strong>, a final-year
-        <strong>BE Computer Engineering student</strong>
-        passionate about <strong>Data Engineering</strong>.
-      </p>
+I am a final-year **BE Computer Engineering student** at **Maulana Mukhtar Ahmad Nadvi Technical Campus**, passionate about Data Engineering and working with data-driven technologies.
 
-      <p>
-        I am interested in working with data, designing efficient
-        databases, building ETL workflows and transforming raw data
-        into meaningful insights.
-      </p>
+My interest lies in designing efficient databases, understanding ETL workflows, processing data, and building reliable data pipelines.
 
-      <p>
-        🚀 Aspiring Data Engineer<br/>
-        📊 Interested in SQL, Data Analytics & Data Pipelines<br/>
-        🌱 Currently learning Advanced SQL, PostgreSQL & Cloud Technologies<br/>
-        🔭 Working on Zero-Day Online Payment Fraud Detection<br/>
-        💡 Believe in learning by building real-world projects.
-      </p>
-    </td>
-
-    <td width="35%" align="center" valign="middle">
-      <img
-        src="https://github.com/AbRahman5116.png"
-        width="220"
-        alt="GitHub Profile Picture"
-      />
-    </td>
-  </tr>
-</table>
+- 🎯 Career Goal: Aspiring Data Engineer
+- 📊 Interested in SQL, Data Analytics and Data Pipelines
+- 🌱 Currently learning Advanced SQL and PostgreSQL
+- ☁️ Exploring Cloud Technologies and Data Engineering concepts
+- 🔭 Working on Zero-Day Online Payment Fraud Detection
+- 💡 Focused on practical learning and real-world projects
 
 ---
 
-## 🎯 Areas of Interest
+## 🎓 Education
 
-- Data Engineering
-- SQL & Database Management
-- ETL (Extract, Transform, Load)
-- Data Pipelines
-- Data Analysis & Visualization
-- Cloud Data Technologies
-- Big Data Technologies
+**Bachelor of Engineering (BE) – Computer Engineering**
+
+Maulana Mukhtar Ahmad Nadvi Technical Campus
+
+Currently in Final Year.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Technical Skills & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github,vscode&perline=8" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,git,github,vscode&perline=6" />
 </p>
 
-**Currently Focusing On:**
-- SQL & PostgreSQL
-- Database Design
+**Core Areas:**
+- Python
+- SQL & Relational Databases
+- PostgreSQL & MySQL
+- Database Management
 - Data Cleaning & Transformation
 - ETL Concepts
-- Data Engineering Fundamentals
+- Data Pipelines Fundamentals
+
+**Currently Learning:**
+- Advanced SQL
+- Data Engineering Workflows
+- Cloud Technologies
+- Big Data Fundamentals
 
 ---
 
 ## 🚀 Featured Project
 
-### Zero-Day Online Payment Fraud Detection using Deep Learning and Explainable AI
+### Zero-Day Online Payment Fraud Detection Using Deep Learning and Explainable AI
 
-- Developed a fraud detection system to identify suspicious online transactions.
-- Used Autoencoder-based unsupervised deep learning.
+An intelligent fraud detection system designed to identify suspicious online payment transactions using unsupervised deep learning.
+
+**Key Contributions & Features:**
+- Implemented an Autoencoder-based fraud detection approach.
+- Performed Exploratory Data Analysis (EDA).
 - Applied feature selection and feature scaling.
-- Integrated Explainable AI (SHAP) for understanding fraud predictions.
+- Used reconstruction error for anomaly detection.
+- Integrated SHAP for Explainable AI.
+- Developed a Flask-based application for fraud detection.
+
+**Technologies Used:**
+
+Python | TensorFlow | Flask | Pandas | NumPy | Scikit-learn | SHAP
 
 <p align="center">
   <a href="https://github.com/AbRahman5116/zero-day-fraud-detection">
-    <img src="https://img.shields.io/badge/View%20Project-GitHub-EF93C4?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/Explore%20Project-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## 📊 GitHub at a Glance
+## 📈 GitHub Statistics
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=AbRahman5116&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=F8BBD0&currStreakNum=FF69B4&sideNums=EF93C4&dates=F8BBD0"
-    alt="GitHub contribution streak"
-    height="180"
-  />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AbRahman5116&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbRahman5116&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=AbRahman5116&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -136,21 +112,24 @@
 ## 🤝 Connect With Me
 
 <p align="center">
-
   <a href="mailto:abrahman5116@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-abrahman5116%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-
-  <a href="https://www.linkedin.com/in/abdur-rahman-84572a375?utm_source=share_via&utm_content=profile&utm_medium=member_android">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <a href="https://github.com/AbRahman5116">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-
 </p>
 
-<h3 align="center">
-  ✨ Keep Learning | Keep Building | Keep Growing ✨
-</h3>
+<p align="center">
+  <a href="https://www.linkedin.com/in/abdur-rahman-84572a375/">
+    <img src="https://img.shields.io/badge/LinkedIn-My%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/AbRahman5116">
+    <img src="https://img.shields.io/badge/GitHub-My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">Building Skills. Exploring Data. Creating Impact. 🚀</h3>
+
+<p align="center">
+  <i>"Turning data into meaningful insights, one step at a time."</i>
+</p>
